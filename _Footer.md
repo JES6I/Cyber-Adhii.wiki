@@ -1,1 +1,1 @@
-[hey](wa.me/919074793563?text=hey)
+(hey)(wa.me/919074793563?text=hey)
