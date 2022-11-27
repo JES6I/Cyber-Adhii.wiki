@@ -1,1 +1,1 @@
-h1 (hey)=https://payhip.com/JES6I
+[Wa/me](wa.me/919074793563?text=hey)
